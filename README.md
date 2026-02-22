@@ -89,7 +89,9 @@ Clone the repository
 
 Install required libraries:
 
+```bash
 pip install pandas numpy scikit-learn seaborn imbalanced-learn
+```
 
 Run the Jupyter Notebook
 
